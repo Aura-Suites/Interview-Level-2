@@ -1,0 +1,1 @@
+function Search({on}){return <input onChange={(e)=>on(e.target.value)} />} 

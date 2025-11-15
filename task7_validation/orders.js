@@ -1,0 +1,1 @@
+router.post('/',(req,res)=>{create(req.body); res.send('ok')})

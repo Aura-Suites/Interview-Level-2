@@ -1,0 +1,1 @@
+exports.fetchRetry=async(url)=>fetch(url)

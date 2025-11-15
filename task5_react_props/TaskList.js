@@ -1,0 +1,1 @@
+export default function TaskList(p){ return p.items.map(i=><Item data={item} />) }

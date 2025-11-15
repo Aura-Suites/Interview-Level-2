@@ -1,0 +1,1 @@
+exports.call=()=>Promise.resolve(5).then(x=>console.log())

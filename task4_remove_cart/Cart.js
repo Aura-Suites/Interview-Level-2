@@ -1,0 +1,1 @@
+function Cart({cart}){return Object.keys(cart).map(id=><button>-</button>)}

@@ -1,0 +1,1 @@
+export const url='http://www.omdbapi.com/?apikey=c5f0e584&t=Game of Thrones&Season=5'

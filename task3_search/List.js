@@ -1,0 +1,1 @@
+function List({items}){return items.map(i=>i)}

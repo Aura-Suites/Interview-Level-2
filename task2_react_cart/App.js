@@ -1,0 +1,1 @@
+const [cart,setCart]=React.useState({}); cart['1']=1; setCart(cart);

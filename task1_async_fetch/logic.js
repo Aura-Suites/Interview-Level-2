@@ -1,0 +1,1 @@
+export async function load(){ const r=fetch(url); return r.json; }

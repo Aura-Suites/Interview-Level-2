@@ -1,0 +1,1 @@
+export default function Item({data}){ return <li>{data.name}</li> }
